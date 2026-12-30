@@ -12,7 +12,7 @@ const I18N = {
 
         // Header
         header: {
-            role: 'Predoctoral Researcher',
+            role: 'Postdoctoral Researcher',
             affiliation: 'Research Group: <a href="https://simd.i3a.uclm.es/" target="_blank" rel="noopener">Intelligent Systems and Data Mining (SIMD)</a>',
             university: 'University of Castilla-La Mancha',
             email: 'Email',
@@ -25,8 +25,8 @@ const I18N = {
         // Home page
         home: {
             aboutTitle: 'About Me',
-            aboutText: `Predoctoral researcher in the <strong>Intelligent Systems and Data Mining (SIMD)</strong> 
-        group at I3A Institute in Albacete, with FPU21/01074 contract. My work focuses on <strong>federated learning</strong> 
+            aboutText: `Postdoctoral researcher in the <strong>Intelligent Systems and Data Mining (SIMD)</strong> 
+        group at I3A Institute in Albacete. I received my PhD from the University of Castilla-La Mancha in 2026, with an FPU grant (FPU21/01074). My work focuses on <strong>federated learning</strong> 
         of probabilistic graphical models such as <strong>Bayesian networks</strong>, developing algorithms 
         that enable learning from distributed data while preserving privacy.`,
             featuredTitle: 'Featured Publications',
@@ -71,7 +71,7 @@ const I18N = {
 
         // Header
         header: {
-            role: 'Investigador Predoctoral',
+            role: 'Investigador Postdoctoral',
             affiliation: 'Grupo de Investigación: <a href="https://simd.i3a.uclm.es/" target="_blank" rel="noopener">Sistemas Inteligentes y Minería de Datos (SIMD)</a>',
             university: 'Universidad de Castilla-La Mancha',
             email: 'Email',
@@ -84,8 +84,8 @@ const I18N = {
         // Home page
         home: {
             aboutTitle: 'Sobre mí',
-            aboutText: `Investigador predoctoral en el grupo de <strong>Sistemas Inteligentes y Minería de Datos (SIMD)</strong> 
-        del Instituto en Insvestigación en Informática de Albacete (I3A), con un contrato FPU21/01074. Mi trabajo se centra en el <strong>aprendizaje federado</strong> 
+            aboutText: `Investigador postdoctoral en el grupo de <strong>Sistemas Inteligentes y Minería de Datos (SIMD)</strong> 
+        del Instituto de Investigación en Informática de Albacete (I3A). Me doctoré en la Universidad de Castilla-La Mancha en 2026, con un contrato FPU (FPU21/01074). Mi trabajo se centra en el <strong>aprendizaje federado</strong> 
         de modelos gráficos probabilísticos como las <strong>redes bayesianas</strong>, desarrollando algoritmos 
         que permiten aprender de datos distribuidos preservando la privacidad.`,
             featuredTitle: 'Publicaciones Destacadas',
